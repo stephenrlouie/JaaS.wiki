@@ -1,1 +1,1 @@
-Welcome to the JaaS wiki!
+JaaS - Jokes As A Service
